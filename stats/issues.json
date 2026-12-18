@@ -1,1 +1,7 @@
-{"schemaVersion":1,"label":"carregando","message":"...","color":"3b0f4f","style":"for-the-badge"}
+{
+  "schemaVersion": 1,
+  "label": "Issues criadas",
+  "message": "30",
+  "color": "ff3860",
+  "style": "for-the-badge"
+}

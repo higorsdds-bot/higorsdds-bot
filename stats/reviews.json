@@ -1,1 +1,7 @@
-{"schemaVersion":1,"label":"carregando","message":"...","color":"3b0f4f","style":"for-the-badge"}
+{
+  "schemaVersion": 1,
+  "label": "Reviews feitas",
+  "message": "5",
+  "color": "7c4dff",
+  "style": "for-the-badge"
+}
