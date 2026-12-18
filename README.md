@@ -80,7 +80,7 @@
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=higorsdds-bot&show_icons=true&count_private=true&hide=prs,issues,contribs&theme=tokyonight&hide_border=true&bg_color=0d0221&title_color=e879f9&icon_color=ff3860&text_color=f5e6ff&locale=pt-br" alt="Estatísticas do GitHub" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=higorsdds-bot&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0221&title_color=e879f9&text_color=f5e6ff&locale=pt-br" alt="Linguagens mais usadas" />
+<img height="170" src="https://raw.githubusercontent.com/higorsdds-bot/higorsdds-bot/main/stats/languages.svg" alt="Linguagens mais usadas" />
 
 <br/>
 
