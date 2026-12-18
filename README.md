@@ -69,16 +69,23 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=higorsdds-bot&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0221&title_color=e879f9&icon_color=ff3860&text_color=f5e6ff&locale=pt-br" alt="Estatísticas do GitHub" />
+<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/higorsdds-bot/higorsdds-bot/main/stats/prs.json" alt="PRs criados" />
+<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/higorsdds-bot/higorsdds-bot/main/stats/merged.json" alt="PRs mergeados" />
+<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/higorsdds-bot/higorsdds-bot/main/stats/issues.json" alt="Issues criadas" />
+<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/higorsdds-bot/higorsdds-bot/main/stats/reviews.json" alt="Reviews feitas" />
+
+</div>
+
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=higorsdds-bot&show_icons=true&count_private=true&include_all_commits=true&hide=prs,issues,contribs&theme=tokyonight&hide_border=true&bg_color=0d0221&title_color=e879f9&icon_color=ff3860&text_color=f5e6ff&locale=pt-br" alt="Estatísticas do GitHub" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=higorsdds-bot&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0221&title_color=e879f9&text_color=f5e6ff&locale=pt-br" alt="Linguagens mais usadas" />
 
 <br/>
 
 <img src="https://streak-stats.demolab.com/?user=higorsdds-bot&theme=tokyonight&hide_border=true&background=0D0221&ring=E879F9&fire=FF3860&currStreakLabel=E879F9&locale=pt_BR" alt="Sequência de contribuições" />
 
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=higorsdds-bot&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Troféus do GitHub" />
 
 </div>
 
