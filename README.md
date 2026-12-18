@@ -69,17 +69,17 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/higorsdds-bot/higorsdds-bot/main/stats/prs.json" alt="PRs criados" />
-<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/higorsdds-bot/higorsdds-bot/main/stats/merged.json" alt="PRs mergeados" />
-<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/higorsdds-bot/higorsdds-bot/main/stats/issues.json" alt="Issues criadas" />
-<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/higorsdds-bot/higorsdds-bot/main/stats/reviews.json" alt="Reviews feitas" />
+<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/higorsdds-bot/higorsdds-bot/main/stats/prs.json&cacheSeconds=60" alt="PRs criados" />
+<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/higorsdds-bot/higorsdds-bot/main/stats/merged.json&cacheSeconds=60" alt="PRs mergeados" />
+<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/higorsdds-bot/higorsdds-bot/main/stats/issues.json&cacheSeconds=60" alt="Issues criadas" />
+<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/higorsdds-bot/higorsdds-bot/main/stats/reviews.json&cacheSeconds=60" alt="Reviews feitas" />
 
 </div>
 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=higorsdds-bot&show_icons=true&count_private=true&include_all_commits=true&hide=prs,issues,contribs&theme=tokyonight&hide_border=true&bg_color=0d0221&title_color=e879f9&icon_color=ff3860&text_color=f5e6ff&locale=pt-br" alt="Estatísticas do GitHub" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=higorsdds-bot&show_icons=true&count_private=true&hide=prs,issues,contribs&theme=tokyonight&hide_border=true&bg_color=0d0221&title_color=e879f9&icon_color=ff3860&text_color=f5e6ff&locale=pt-br" alt="Estatísticas do GitHub" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=higorsdds-bot&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0221&title_color=e879f9&text_color=f5e6ff&locale=pt-br" alt="Linguagens mais usadas" />
 
 <br/>
