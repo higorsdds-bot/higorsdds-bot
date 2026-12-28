@@ -64,17 +64,6 @@
 
 ---
 
-## 📊 ATRIBUTOS
-
-<div align="center">
-
-<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/higorsdds-bot/higorsdds-bot/main/stats/prs.json&cacheSeconds=60" alt="PRs criados" />
-<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/higorsdds-bot/higorsdds-bot/main/stats/merged.json&cacheSeconds=60" alt="PRs mergeados" />
-<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/higorsdds-bot/higorsdds-bot/main/stats/issues.json&cacheSeconds=60" alt="Issues criadas" />
-<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/higorsdds-bot/higorsdds-bot/main/stats/reviews.json&cacheSeconds=60" alt="Reviews feitas" />
-
-</div>
-
 
 <div align="center">
 
