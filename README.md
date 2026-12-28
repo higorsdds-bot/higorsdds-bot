@@ -7,7 +7,7 @@
 <br/>
 
 <img src="https://img.shields.io/badge/LEVEL-T%C3%89CNICO%20EM%20DEV%20DE%20SISTEMAS-3b0f4f?style=for-the-badge&logo=scroll&logoColor=white" alt="Nível" />
-<img src="https://img.shields.io/badge/GUILD-PREFEITURA%20DE%20VILA%20VELHA-8b0000?style=for-the-badge&logo=castle&logoColor=white" alt="Guilda" />
+<img src="https://img.shields.io/badge/GUILD-SEM%20DE%20GUILDA-8b0000?style=for-the-badge&logo=castle&logoColor=white" alt="Guilda" />
 <img src="https://img.shields.io/badge/STATUS-ONLINE-00c853?style=for-the-badge&logo=gamepad&logoColor=white" alt="Status online" />
 
 </div>
