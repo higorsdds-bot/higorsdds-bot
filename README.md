@@ -57,7 +57,7 @@
 
 | Missão | Descrição | Status |
 |---|---|---|
-| 🐉 **Sistemas públicos** | Desenvolvimento e evolução de APIs e sistemas na Prefeitura de Vila Velha | `EM ANDAMENTO` |
+| 🐉 **Sistemas públicos** | Desenvolvimento e evolução de APIs e sistemas na Prefeitura de Vila Velha | `ENCERRADO` |
 | ☁️ **Google Cloud** | Estudos para a certificação Professional Cloud Developer | `QUEST ATIVA` |
 | 📖 **O Período Ruby** | Light novel de fantasia sombria escrita e publicada por mim | `LORE EM EXPANSÃO` |
 | 🎓 **SENAI Porto** | Técnico em Desenvolvimento de Sistemas concluído | `QUEST COMPLETA` |
