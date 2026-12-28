@@ -21,7 +21,7 @@
 ║  NOME ......... Higor                                        ║
 ║  CLASSE ....... Desenvolvedor Full Stack                     ║
 ║  ORIGEM ....... Vila Velha — Espírito Santo, Brasil          ║
-║  GUILDA ....... Prefeitura de Vila Velha                     ║
+║  GUILDA ....... :::::::::::::::::::::::::::                  ║
 ║  MISSÃO ....... Construir sistemas que servem pessoas        ║
 ║  QUEST ATUAL .. Google Professional Cloud Developer          ║
 ║  LORE ......... Autor de “O Período Ruby”                    ║
